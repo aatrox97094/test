@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "graphId": 13,
+    "totalNodes": 5,
+    "totalRelationships": 3,
+    "generatedAt": "2025-09-19T06:54:02.303Z"
+  },
+  "nodes": [
+    {
+      "id": "88",
+      "label": "第1章 Python基础语法",
+      "description": "Python基础语法是编程入门的基础，重点讲解Python的核心语法规则。",
+      "tags": [
+        "Python基础",
+        "变量",
+        "数据类型"
+      ]
+    },
+    {
+      "id": "89",
+      "label": "1.1 变量和数据类型",
+      "description": "介绍Python中变量的基本概念和常见数据类型。",
+      "tags": [
+        "变量",
+        "数据类型",
+        "动态类型"
+      ]
+    },
+    {
+      "id": "90",
+      "label": "1.2 运算符和表达式",
+      "description": "介绍Python中用于运算的基本符号及其构成的表达式。",
+      "tags": [
+        "运算符",
+        "表达式",
+        "算术运算符"
+      ]
+    },
+    {
+      "id": "91",
+      "label": "第2章 控制结构",
+      "description": "编程中实现逻辑控制和重复操作的核心内容。",
+      "tags": [
+        "控制结构",
+        "条件语句",
+        "循环语句"
+      ]
+    },
+    {
+      "id": "92",
+      "label": "2.1 条件语句",
+      "description": "介绍Python中的条件控制结构，用于根据不同条件执行相应的代码块。",
+      "tags": [
+        "条件判断",
+        "分支逻辑",
+        "流程控制"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "88",
+      "target": "89",
+      "label": "包含"
+    },
+    {
+      "source": "88",
+      "target": "90",
+      "label": "包含"
+    },
+    {
+      "source": "91",
+      "target": "92",
+      "label": "包含"
+    }
+  ]
+}

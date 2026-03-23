@@ -1,0 +1,16 @@
+{
+  "name": "python-knowledge-graph-creator",
+  "version": "1.0.0",
+  "description": "Script to create Python knowledge graph in the admin account",
+  "main": "create_python_knowledge_graph.js",
+  "scripts": {
+    "start": "node create_python_knowledge_graph.js",
+    "install-deps": "npm install axios"
+  },
+  "dependencies": {
+    "axios": "^1.10.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
+
